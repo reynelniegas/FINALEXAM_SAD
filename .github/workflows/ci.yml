@@ -2,7 +2,16 @@ name: Static site checks
 
 on:
   push:
+    branches:
+      - dev/Niegas
+      - develop
   pull_request:
+    branches:
+      - develop
+    types:
+      - opened
+      - synchronize
+      - reopened
 
 permissions:
   contents: read
